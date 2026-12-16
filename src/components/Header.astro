@@ -1,0 +1,553 @@
+---
+import logoDark from '../assets/logo-dark.png';
+import logoWhite from '../assets/logo-white.png';
+---
+
+<header class="site-header" id="site-header">
+  <div class="header__wrapper">
+
+    <!-- LEFT: main nav (desktop) / hamburger + search (mobile) -->
+    <div class="header__main-nav">
+      <div class="header__icon-list">
+        <!-- Hamburger (mobile only) -->
+        <button type="button" class="header__hamburger tap-area" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+          <svg role="presentation" stroke-width="2" focusable="false" width="22" height="22" viewBox="0 0 22 22">
+            <path d="M1 5h20M1 11h20M1 17h20" stroke="currentColor" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <!-- Search (mobile only) -->
+        <a href="/search" class="tap-area header__search-mobile" aria-label="Search">
+          <svg role="presentation" stroke-width="2" focusable="false" width="22" height="22" viewBox="0 0 22 22">
+            <circle cx="11" cy="10" r="7" fill="none" stroke="currentColor"/>
+            <path d="m16 15 3 3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Desktop navigation -->
+      <nav class="header__nav" aria-label="Main navigation">
+        <ul class="header__nav-list" role="list">
+
+          <!-- OUR WORLD (dropdown) -->
+          <li class="header__nav-item header__nav-item--dropdown">
+            <button class="header__nav-btn" aria-haspopup="true" aria-expanded="false">
+              OUR WORLD
+              <svg role="presentation" focusable="false" width="10" height="7" viewBox="0 0 10 7">
+                <path d="m1 1 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+            <div class="header__dropdown" role="region">
+              <ul class="header__dropdown-list">
+                <li><a href="/pages/our-story">Our Story</a></li>
+                <li><a href="/blogs/journal">Journal</a></li>
+                <li><a href="/pages/inspiration">Inspiration</a></li>
+                <li><a href="/pages/values">Values</a></li>
+                <li><a href="/pages/join-our-club">The Club</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- COLLECTIONS (dropdown) -->
+          <li class="header__nav-item header__nav-item--dropdown">
+            <button class="header__nav-btn" aria-haspopup="true" aria-expanded="false">
+              COLLECTIONS
+              <svg role="presentation" focusable="false" width="10" height="7" viewBox="0 0 10 7">
+                <path d="m1 1 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+            <div class="header__dropdown" role="region">
+              <ul class="header__dropdown-list">
+                <li><a href="/collections/redentore">Redentore</a></li>
+                <li><a href="/collections/bucintoro">Bucintoro</a></li>
+                <li><a href="/collections/redentore-diver">Redentore Diver</a></li>
+                <li><a href="/collections/all">All Watches</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- OUR ATELIER (link) -->
+          <li class="header__nav-item">
+            <a href="/pages/our-atelier" class="header__nav-link">OUR ATELIER</a>
+          </li>
+
+          <!-- RETAILERS (link) -->
+          <li class="header__nav-item">
+            <a href="/pages/retailers" class="header__nav-link">RETAILERS</a>
+          </li>
+
+        </ul>
+      </nav>
+    </div>
+
+    <!-- CENTER: logo -->
+    <div class="header__logo">
+      <a href="/" aria-label="Venezianico – Home">
+        <img
+          src={logoDark.src}
+          alt="Venezianico"
+          class="header__logo-img header__logo-img--dark"
+          width="310" height="85"
+        />
+        <img
+          src={logoWhite.src}
+          alt="Venezianico"
+          class="header__logo-img header__logo-img--white"
+          width="310" height="85"
+        />
+      </a>
+    </div>
+
+    <!-- RIGHT: secondary icons -->
+    <div class="header__secondary-nav">
+      <ul class="header__icon-list" role="list">
+        <li>
+          <a href="/search" class="tap-area" aria-label="Search">
+            <svg role="presentation" stroke-width="2" focusable="false" width="22" height="22" viewBox="0 0 22 22">
+              <circle cx="11" cy="10" r="7" fill="none" stroke="currentColor"/>
+              <path d="m16 15 3 3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/account/login" class="tap-area" aria-label="Account">
+            <svg role="presentation" stroke-width="2" focusable="false" width="22" height="22" viewBox="0 0 22 22">
+              <circle cx="11" cy="7" r="4" fill="none" stroke="currentColor"/>
+              <path d="M3.5 19c1.421-2.974 4.247-5 7.5-5s6.079 2.026 7.5 5" fill="none" stroke="currentColor" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/cart" class="tap-area header__cart-btn" aria-label="Cart">
+            <svg role="presentation" stroke-width="2" focusable="false" width="22" height="22" viewBox="0 0 22 22">
+              <path d="M9.182 18.454a.91.91 0 1 1-1.818 0 .91.91 0 0 1 1.818 0Zm7.272 0a.91.91 0 1 1-1.818 0 .91.91 0 0 1 1.819 0Z" fill="currentColor"/>
+              <path d="M5.336 6.636H21l-3.636 8.182H6.909L4.636 3H1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="header__cart-count" aria-hidden="true">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</header>
+
+<!-- Mobile menu drawer -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu__overlay"></div>
+  <nav class="mobile-menu__panel" aria-label="Mobile navigation">
+    <button class="mobile-menu__close tap-area" aria-label="Close menu">
+      <svg role="presentation" stroke-width="2" focusable="false" width="22" height="22" viewBox="0 0 24 24">
+        <path d="M17.658 6.343 6.344 17.657M17.658 17.657 6.344 6.343" stroke="currentColor"/>
+      </svg>
+    </button>
+    <ul class="mobile-menu__list">
+      <li><a href="/pages/our-story">Our Story</a></li>
+      <li><a href="/blogs/journal">Journal</a></li>
+      <li><a href="/pages/inspiration">Inspiration</a></li>
+      <li><a href="/pages/values">Values</a></li>
+      <li><a href="/pages/join-our-club">The Club</a></li>
+      <li class="mobile-menu__divider"></li>
+      <li><a href="/collections/all">Collections</a></li>
+      <li><a href="/pages/our-atelier">Our Atelier</a></li>
+      <li><a href="/pages/retailers">Retailers</a></li>
+    </ul>
+  </nav>
+</div>
+
+<style>
+  /* ── Tokens ── */
+  :root {
+    --header-height: 60px;
+    --header-logo-width: 100px;
+  }
+
+  @media (min-width: 700px) {
+    :root {
+      --header-height: 76px;
+      --header-logo-width: 155px;
+    }
+  }
+
+  /* ── Base ── */
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    color: #fff;
+    transition: background-color 0.4s ease, backdrop-filter 0.4s ease;
+  }
+
+  /* Transparent over intro video */
+  .site-header {
+    background-color: transparent;
+  }
+
+  /* Solid after scrolling past intro */
+  .site-header.is-scrolled {
+    background-color: rgba(4, 2, 8, 0.92);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  /* ── Wrapper ── */
+  .header__wrapper {
+    display: grid;
+    grid-template-areas: "main-nav logo secondary-nav";
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    padding-block: 1.125rem;
+    padding-inline: clamp(1rem, 4vw, 2.5rem);
+    height: var(--header-height);
+  }
+
+  @media (min-width: 1150px) {
+    .header__wrapper {
+      grid-template-areas: "logo main-nav secondary-nav";
+      grid-template-columns: minmax(0, 1fr) fit-content(70%) minmax(0, 1fr);
+    }
+  }
+
+  /* ── Logo ── */
+  .header__logo {
+    grid-area: logo;
+    display: flex;
+    justify-content: center;
+  }
+
+  @media (min-width: 1150px) {
+    .header__logo {
+      justify-content: flex-start;
+    }
+  }
+
+  .header__logo a {
+    display: block;
+    line-height: 0;
+  }
+
+  .header__logo-img {
+    width: var(--header-logo-width);
+    height: auto;
+    display: block;
+  }
+
+  /* Show dark logo when scrolled (white bg), white logo when transparent */
+  .header__logo-img--dark  { display: none; }
+  .header__logo-img--white { display: block; }
+
+  .site-header.is-scrolled .header__logo-img--dark  { display: block; }
+  .site-header.is-scrolled .header__logo-img--white { display: none; }
+
+  /* ── Main nav area ── */
+  .header__main-nav {
+    grid-area: main-nav;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  /* Icon list container */
+  .header__icon-list {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hamburger + mobile search: hidden by default (desktop-first) */
+  .header__hamburger,
+  .header__search-mobile {
+    display: none !important;
+  }
+
+  /* Desktop nav: visible by default */
+  .header__nav { display: block; }
+
+  /* Mobile: show hamburger/search, hide desktop nav */
+  @media (max-width: 1149px) {
+    .header__hamburger,
+    .header__search-mobile {
+      display: flex !important;
+    }
+
+    .header__nav { display: none; }
+  }
+
+  .header__nav-list {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .header__nav-item {
+    position: relative;
+  }
+
+  .header__nav-btn,
+  .header__nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 0;
+    white-space: nowrap;
+    opacity: 0.85;
+    transition: opacity 0.2s;
+  }
+
+  .header__nav-btn:hover,
+  .header__nav-link:hover { opacity: 1; }
+
+  /* Dropdown chevron rotation */
+  .header__nav-btn svg {
+    transition: transform 0.25s;
+  }
+  .header__nav-btn[aria-expanded="true"] svg {
+    transform: rotate(180deg);
+  }
+
+  /* ── Dropdown ── */
+  .header__dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 1.25rem);
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(4, 2, 8, 0.96);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 1.5rem 2rem;
+    min-width: 180px;
+    white-space: nowrap;
+  }
+
+  .header__nav-item--dropdown:hover .header__dropdown,
+  .header__nav-btn[aria-expanded="true"] + .header__dropdown {
+    display: block;
+  }
+
+  .header__dropdown-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .header__dropdown-list a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    transition: color 0.2s;
+  }
+
+  .header__dropdown-list a:hover { color: #fff; }
+
+  /* ── Secondary nav ── */
+  .header__secondary-nav {
+    grid-area: secondary-nav;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .header__secondary-nav .header__icon-list {
+    gap: 0.5rem;
+  }
+
+  /* ── Tap areas (icon buttons) ── */
+  .tap-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    color: inherit;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    position: relative;
+    opacity: 0.85;
+    transition: opacity 0.2s;
+  }
+
+  .tap-area:hover { opacity: 1; }
+
+  /* Cart count bubble */
+  .header__cart-btn { position: relative; }
+
+  .header__cart-count {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    min-width: 16px;
+    height: 16px;
+    border-radius: 999px;
+    background: #fff;
+    color: #000;
+    font-size: 0.625rem;
+    font-weight: 700;
+    line-height: 16px;
+    text-align: center;
+    padding-inline: 3px;
+    display: none;
+  }
+
+  .header__cart-count[data-count]:not([data-count="0"]) {
+    display: block;
+  }
+
+  /* ── Mobile Menu ── */
+  .mobile-menu {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    pointer-events: none;
+  }
+
+  .mobile-menu[aria-hidden="false"] {
+    pointer-events: auto;
+  }
+
+  .mobile-menu__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .mobile-menu[aria-hidden="false"] .mobile-menu__overlay {
+    opacity: 1;
+  }
+
+  .mobile-menu__panel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(320px, 85vw);
+    background: rgba(4, 2, 8, 0.97);
+    backdrop-filter: blur(16px);
+    padding: 5rem 2rem 2rem;
+    transform: translateX(-100%);
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow-y: auto;
+  }
+
+  .mobile-menu[aria-hidden="false"] .mobile-menu__panel {
+    transform: translateX(0);
+  }
+
+  .mobile-menu__close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    color: #fff;
+  }
+
+  .mobile-menu__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .mobile-menu__list a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.125rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+
+  .mobile-menu__list a:hover { color: #fff; }
+
+  .mobile-menu__divider {
+    height: 1px;
+    background: rgba(255,255,255,0.12);
+  }
+</style>
+
+<script>
+  // ── Scroll-aware header ──
+  const header = document.getElementById('site-header') as HTMLElement;
+
+  const updateHeader = () => {
+    if (window.scrollY > 60) {
+      header.classList.add('is-scrolled');
+    } else {
+      header.classList.remove('is-scrolled');
+    }
+  };
+
+  window.addEventListener('scroll', updateHeader, { passive: true });
+  updateHeader();
+
+  // ── Mobile menu toggle ──
+  const hamburger = header.querySelector('.header__hamburger') as HTMLButtonElement;
+  const mobileMenu = document.getElementById('mobile-menu') as HTMLElement;
+  const mobileClose = mobileMenu?.querySelector('.mobile-menu__close') as HTMLButtonElement;
+  const overlay = mobileMenu?.querySelector('.mobile-menu__overlay') as HTMLElement;
+
+  const openMenu = () => {
+    mobileMenu.setAttribute('aria-hidden', 'false');
+    hamburger.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  };
+
+  const closeMenu = () => {
+    mobileMenu.setAttribute('aria-hidden', 'true');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  };
+
+  hamburger?.addEventListener('click', openMenu);
+  mobileClose?.addEventListener('click', closeMenu);
+  overlay?.addEventListener('click', closeMenu);
+
+  // ── Desktop dropdown toggle ──
+  const dropdownBtns = header.querySelectorAll('.header__nav-btn[aria-haspopup]');
+
+  dropdownBtns.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+      // Close all others
+      dropdownBtns.forEach(b => b.setAttribute('aria-expanded', 'false'));
+      if (!isExpanded) {
+        (btn as HTMLElement).setAttribute('aria-expanded', 'true');
+      }
+      e.stopPropagation();
+    });
+  });
+
+  document.addEventListener('click', () => {
+    dropdownBtns.forEach(b => b.setAttribute('aria-expanded', 'false'));
+  });
+</script>
