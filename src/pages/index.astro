@@ -1,6 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
+import Parallax from '../components/Parallax.astro';
+import HeroProduct from '../components/HeroProduct.astro';
 import videoSrc from '../assets/relogio-espacial.mp4';
 ---
 
@@ -14,6 +16,9 @@ import videoSrc from '../assets/relogio-espacial.mp4';
       </video>
       <div class="intro-overlay" aria-hidden="true"></div>
     </section>
+
+    <Parallax />
+    <HeroProduct />
   </main>
 </Layout>
 

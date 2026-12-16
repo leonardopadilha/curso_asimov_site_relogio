@@ -1,0 +1,268 @@
+---
+import heroBg from '../assets/relogio_paisagem.png';
+---
+
+<section
+  id="hero"
+  class="hero-section"
+  style={`--hero-bg: url("${heroBg.src}")`}
+>
+  <div class="hero-container">
+    <div class="hero-content">
+
+      <h1 class="hero-title">
+        <span>VENEZIANICO</span>
+        <span>REDENTORE</span>
+      </h1>
+
+      <p class="hero-description">
+        Um tributo à beleza mística do céu veneziano. O dial em autêntico vidro
+        de Aventurina capta o brilho eterno das estrelas, unindo o requinte da
+        lapidação artesanal ao coração mecânico do calibre Seiko NH35A.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#adquirir" class="btn-solid" id="btnHeroReserve">
+          Reservar Edição
+        </a>
+        <a href="#especificacoes-detalhadas" class="btn-outline" id="btnHeroSpecs">
+          Especificações
+        </a>
+      </div>
+
+      <div class="specs-bar">
+        <div class="spec-item">
+          <span class="spec-value">Seiko NH35A</span>
+          <span class="spec-label">Calibre</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-value">Cristal Safira</span>
+          <span class="spec-label">Vidro</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-value">Aço 316L</span>
+          <span class="spec-label">Caixa</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  /* ── Background ── */
+  .hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    background-image: var(--hero-bg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* anchor the subject (right half) to viewport right; neutral gray fills left */
+    background-position: 70% center;
+    /* entrance: starts invisible, fades in when section enters viewport */
+    opacity: 0;
+    transition: opacity 0.9s ease-out;
+  }
+
+  .hero-section.is-visible {
+    opacity: 1;
+  }
+
+  /* ── Layout ── */
+  .hero-container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 120px 72px;
+    box-sizing: border-box;
+  }
+
+  /* ── Editorial block — sits in the neutral gray space ── */
+  .hero-content {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  /* ── Title ── */
+  .hero-title {
+    font-family: 'EB Garamond', 'Georgia', serif;
+    font-size: clamp(44px, 5vw, 80px);
+    font-weight: 600;
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    color: #0f1218;
+    margin: 0;
+  }
+
+  .hero-title span {
+    display: block;
+  }
+
+  /* ── Description ── */
+  .hero-description {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #3a3d47;
+    max-width: 420px;
+    margin: 0;
+    font-weight: 400;
+  }
+
+  /* ── Buttons ── */
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .btn-solid,
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 28px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+    white-space: nowrap;
+  }
+
+  .btn-solid {
+    background-color: #0f1218;
+    color: #ffffff;
+    border: 1.5px solid #0f1218;
+  }
+
+  .btn-solid:hover {
+    background-color: #1e2535;
+    border-color: #1e2535;
+    transform: translateY(-2px);
+  }
+
+  .btn-outline {
+    background-color: transparent;
+    color: #0f1218;
+    border: 1.5px solid #0f1218;
+  }
+
+  .btn-outline:hover {
+    background-color: rgba(15, 18, 24, 0.07);
+    transform: translateY(-2px);
+  }
+
+  /* ── Specs bar ── */
+  .specs-bar {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(15, 18, 24, 0.18);
+  }
+
+  .spec-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .spec-value {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    color: #0f1218;
+  }
+
+  .spec-label {
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #7a7d87;
+  }
+
+  /* ── Responsive: tablet ── */
+  @media (max-width: 1024px) {
+    .hero-container {
+      padding: 100px 48px;
+    }
+
+    .hero-content {
+      max-width: 440px;
+    }
+  }
+
+  /* ── Responsive: mobile ── */
+  @media (max-width: 640px) {
+    .hero-section {
+      /* on mobile center the watch so it's always visible */
+      background-position: 80% center;
+    }
+
+    .hero-container {
+      padding: 100px 24px 60px;
+      align-items: flex-end;
+    }
+
+    .hero-content {
+      max-width: 100%;
+      gap: 24px;
+    }
+
+    .hero-title {
+      font-size: clamp(36px, 9vw, 52px);
+    }
+
+    .hero-description {
+      font-size: 14px;
+      max-width: 100%;
+    }
+
+    .hero-actions {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .btn-solid,
+    .btn-outline {
+      text-align: center;
+    }
+
+    .specs-bar {
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+  }
+</style>
+
+<script>
+  (() => {
+    const hero = document.getElementById('hero');
+    if (!hero) return;
+
+    const obs = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          hero.classList.add('is-visible');
+          obs.disconnect();
+        }
+      },
+      { threshold: 0.04 }
+    );
+
+    obs.observe(hero);
+  })();
+</script>

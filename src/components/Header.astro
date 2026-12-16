@@ -1,6 +1,5 @@
 ---
-import logoDark from '../assets/logo-dark.png';
-import logoWhite from '../assets/logo-white.png';
+import logo from '../assets/logo_sem_fundo.png';
 ---
 
 <header class="site-header" id="site-header">
@@ -81,18 +80,12 @@ import logoWhite from '../assets/logo-white.png';
 
     <!-- CENTER: logo -->
     <div class="header__logo">
-      <a href="/" aria-label="Venezianico – Home">
+      <a href="/" aria-label="Seculus – Home">
         <img
-          src={logoDark.src}
-          alt="Venezianico"
-          class="header__logo-img header__logo-img--dark"
-          width="310" height="85"
-        />
-        <img
-          src={logoWhite.src}
-          alt="Venezianico"
-          class="header__logo-img header__logo-img--white"
-          width="310" height="85"
+          src={logo.src}
+          alt="Seculus"
+          class="header__logo-img"
+          width="200" height="200"
         />
       </a>
     </div>
@@ -158,13 +151,13 @@ import logoWhite from '../assets/logo-white.png';
   /* ── Tokens ── */
   :root {
     --header-height: 60px;
-    --header-logo-width: 100px;
+    --header-logo-height: 36px;
   }
 
   @media (min-width: 700px) {
     :root {
       --header-height: 76px;
-      --header-logo-width: 155px;
+      --header-logo-height: 44px;
     }
   }
 
@@ -228,17 +221,13 @@ import logoWhite from '../assets/logo-white.png';
   }
 
   .header__logo-img {
-    width: var(--header-logo-width);
-    height: auto;
+    height: var(--header-logo-height);
+    width: auto;
     display: block;
+    /* Logo tem fundo transparente mas cores escuras — inverte para branco no header escuro */
+    filter: brightness(0) invert(1);
+    transition: filter 0.4s ease;
   }
-
-  /* Show dark logo when scrolled (white bg), white logo when transparent */
-  .header__logo-img--dark  { display: none; }
-  .header__logo-img--white { display: block; }
-
-  .site-header.is-scrolled .header__logo-img--dark  { display: block; }
-  .site-header.is-scrolled .header__logo-img--white { display: none; }
 
   /* ── Main nav area ── */
   .header__main-nav {
