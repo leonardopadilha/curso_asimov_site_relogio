@@ -1,0 +1,87 @@
+---
+---
+
+<div class="section section-blends section-full">
+  <div class="scrolling-text scrolling-text--scroll">
+    <div class="scrolling-text__wrapper">
+      <span class="scrolling-text__text heading"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+      <span class="scrolling-text__text heading motion-reduce:hidden" aria-hidden="true"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+      <span class="scrolling-text__text heading motion-reduce:hidden" aria-hidden="true"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+      <span class="scrolling-text__text heading motion-reduce:hidden" aria-hidden="true"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+      <span class="scrolling-text__text heading motion-reduce:hidden" aria-hidden="true"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+      <span class="scrolling-text__text heading motion-reduce:hidden" aria-hidden="true"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+      <span class="scrolling-text__text heading motion-reduce:hidden" aria-hidden="true"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+      <span class="scrolling-text__text heading motion-reduce:hidden" aria-hidden="true"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+      <span class="scrolling-text__text heading motion-reduce:hidden" aria-hidden="true"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+      <span class="scrolling-text__text heading motion-reduce:hidden" aria-hidden="true"><span class="text-gradient">The Renaissance of Watchmaking</span></span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .section-full {
+    width: 100%;
+    overflow: hidden;
+    background-color: #000000;
+  }
+
+  .scrolling-text {
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .scrolling-text__wrapper {
+    display: flex;
+    white-space: nowrap;
+    animation: marquee 30s linear infinite;
+    min-width: max-content;
+  }
+
+  .scrolling-text__text {
+    font-family: 'EB Garamond', 'Georgia', serif;
+    font-style: italic;
+    font-size: 2rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    padding: 0 32px;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  .text-gradient {
+    background: linear-gradient(46deg, #8a8f9b 0%, #d1d5db 25%, #ffffff 50%, #d1d5db 75%, #8a8f9b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  @keyframes marquee {
+    0%   { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .scrolling-text__wrapper {
+      animation: none;
+    }
+    .motion-reduce\:hidden {
+      display: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .scrolling-text__text {
+      font-size: 2rem;
+      padding: 0 20px;
+    }
+    .scrolling-text {
+      padding: 20px 0;
+    }
+  }
+</style>

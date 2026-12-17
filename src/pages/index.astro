@@ -3,6 +3,11 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Parallax from '../components/Parallax.astro';
 import HeroProduct from '../components/HeroProduct.astro';
+import Marquee from '../components/Marquee.astro';
+import AmbientVideo from '../components/AmbientVideo.astro';
+import Specs from '../components/Specs.astro';
+import Gallery from '../components/Gallery.astro';
+import Footer from '../components/Footer.astro';
 import videoSrc from '../assets/relogio-espacial.mp4';
 ---
 
@@ -19,7 +24,12 @@ import videoSrc from '../assets/relogio-espacial.mp4';
 
     <Parallax />
     <HeroProduct />
+    <Marquee />
+    <AmbientVideo />
+    <Specs />
+    <Gallery />
   </main>
+  <Footer />
 </Layout>
 
 <style>
